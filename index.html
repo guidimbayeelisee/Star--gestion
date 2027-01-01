@@ -5,15 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Star Gestion</title>
 <style>
-body { font-family: Arial; text-align: center; padding: 40px; background: #f4f6fb; }
-h1 { color: #1a3a8f; }
-button { background: #1a3a8f; color: white; border: none; padding: 15px 25px; border-radius: 10px; font-size: 16px; }
+body{font-family:Arial;margin:0;background:#f4f6fb}
+header{background:#1a3a8f;color:white;padding:20px;text-align:center}
+.grille{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:15px}
+.carte{color:white;padding:20px;border-radius:12px;text-align:center}
+.carte b{font-size:24px;display:block}
+.vert{background:#16a34a}.violet{background:#7c3aed}
+.orange{background:#ea580c}.bleu{background:#2563eb}
+.menu{padding:15px}
+button{width:100%;padding:16px;margin:6px 0;border:none;border-radius:10px;background:white;font-size:16px;text-align:left}
 </style>
 </head>
 <body>
-<h1>⭐ Star Gestion</h1>
-<p>Application de gestion de stock et de ventes</p>
-<p>Bienvenue Elisée</p>
-<button>Commencer</button>
+<header><h1>⭐ Star Gestion</h1><p>Bienvenue Elisée</p></header>
+<div class="grille">
+<div class="carte vert">Ventes<b>0 F</b></div>
+<div class="carte violet">Achats<b>0 F</b></div>
+<div class="carte orange">Bénéfice<b>0 F</b></div>
+<div class="carte bleu">Produits<b>0</b></div>
+</div>
+<div class="menu">
+<button>📦 Produits</button>
+<button>🛒 Nouvelle vente</button>
+<button>📥 Nouvel achat</button>
+<button>📊 Rapports</button>
+</div>
 </body>
 </html>
